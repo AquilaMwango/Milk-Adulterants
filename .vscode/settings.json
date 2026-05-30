@@ -1,0 +1,6 @@
+{
+    "html.suggest.hideEndTagSuggestions": true,
+    "editor.inlineSuggest.suppressSuggestions": true,
+    "editor.inlineSuggest.triggerCommandOnProviderChange": true,
+    "chat.disableAIFeatures": true
+}
